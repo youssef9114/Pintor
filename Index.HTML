@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Galería Picasso</title>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #fff176;
+            color: #111;
+            margin: 0;
+            text-align: center;
+        }
+
+        .hero {
+            height: 45vh;
+            background: url("Portada.jpg") center/cover no-repeat;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff59d;
+        }
+
+
+
+        .intro {
+            max-width: 900px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: #fff59d;
+            border-radius: 10px;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            padding: 20px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .gallery article {
+            border-radius: 1px;
+            padding: 10px;
+            transition: transform 0.3s ease;
+        }
+
+        .gallery article:hover {
+            transform: scale(1.5);
+        }
+
+        .gallery img {
+            width: 100%;
+            border-radius: 8px;
+        }
+
+        .gallery h3 {
+            margin: 10px 0 5px;
+            font-size: 1em;
+        }
+
+        .gallery p {
+            font-size: 0.9em;
+        }
+
+        footer {
+            margin: 20px 0;
+            color: #000;
+        }
+
+        @media (max-width: 800px) {
+            .gallery {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="hero">
+        <h1>Pablo Picasso</h1>
+    </div>
+
+    <h2>Galeria de Pintures</h2>
+
+    <div class="intro">
+        <p>Pablo Ruiz Picasso (1881–1973) va ser un pintor i artista espanyol que va passar
+            la major part de la vida a França. Considerat un dels creadors del cubisme i una
+            de les figures més influents de l'art del segle XX, va explorar una gran varietat
+            d'estils i tècniques, incloent-hi pintura, escultura i ceràmica.</p>
+    </div>
+
+    <section class="gallery">
+        <article>
+            <img src="1.jpg" alt="">
+
+        </article>
+        <article>
+            <img src="2.jpg" alt="">
+
+        </article>
+        <article>
+            <img src="3.jpg" alt="">
+
+        </article>
+        <article>
+            <img src="4.jpg" alt="">
+        </article>
+
+        <article>
+            <img src="5.avif" alt="">
+        </article>
+
+        <article>
+            <img src="6.webp" alt="">
+        </article>
+
+        <article>
+            <img src="P7.jpeg" alt="">
+        </article>
+
+        <article>
+            <img src="8.webp" alt="">
+        </article>
+
+        <article>
+            <img src="9.webp" alt="">
+        </article>
+
+        <article>
+            <img src="10.jpg" alt="">
+        </article>
+    </section>
+
+    <footer>
+        © 2026 Pablo Picasso
+    </footer>
+
+</body>
+</html>
